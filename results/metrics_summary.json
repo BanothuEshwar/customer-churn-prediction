@@ -1,0 +1,83 @@
+{
+  "dataset": {
+    "total_records": 7043,
+    "churned_customers": 1869,
+    "churn_rate_pct": 26.54,
+    "month_to_month_churn_pct": 42.71,
+    "two_year_churn_pct": 2.83,
+    "electronic_check_churn_pct": 45.29,
+    "fiber_optic_churn_pct": 41.89,
+    "first_year_churn_pct": 47.44,
+    "top_features": [
+      "tenure",
+      "TotalCharges",
+      "Contract_Two year",
+      "InternetService_Fiber optic",
+      "MonthlyCharges",
+      "AvgMonthlySpend"
+    ],
+    "best_model_by_roc_auc": "Gradient Boosting"
+  },
+  "models": {
+    "Logistic Regression": {
+      "cv_roc_auc": 0.8459,
+      "cv_f1": 0.627,
+      "cv_recall": 0.7953,
+      "test_accuracy": 0.7331,
+      "test_precision": 0.4983,
+      "test_recall": 0.7914,
+      "test_f1": 0.6116,
+      "test_roc_auc": 0.8424,
+      "confusion_matrix": [
+        [
+          737,
+          298
+        ],
+        [
+          78,
+          296
+        ]
+      ]
+    },
+    "Random Forest": {
+      "cv_roc_auc": 0.846,
+      "cv_f1": 0.6295,
+      "cv_recall": 0.7679,
+      "test_accuracy": 0.7544,
+      "test_precision": 0.5248,
+      "test_recall": 0.7914,
+      "test_f1": 0.6311,
+      "test_roc_auc": 0.8427,
+      "confusion_matrix": [
+        [
+          767,
+          268
+        ],
+        [
+          78,
+          296
+        ]
+      ]
+    },
+    "Gradient Boosting": {
+      "cv_roc_auc": 0.8485,
+      "cv_f1": 0.5765,
+      "cv_recall": 0.507,
+      "test_accuracy": 0.8041,
+      "test_precision": 0.6701,
+      "test_recall": 0.516,
+      "test_f1": 0.5831,
+      "test_roc_auc": 0.8447,
+      "confusion_matrix": [
+        [
+          940,
+          95
+        ],
+        [
+          181,
+          193
+        ]
+      ]
+    }
+  }
+}
